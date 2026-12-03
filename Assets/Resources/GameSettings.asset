@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: GameSettings
   m_EditorClassIdentifier: Assembly-CSharp::GameSettings
   ramDamageMultiplier: 1
-  ramIgnoresShield: 1
+  ramIgnoresShield: 0
   ramKillGivesScore: 1
   stageClearHeal: 0.5
   stageStartInvulnerability: 2.5
@@ -36,13 +36,13 @@ MonoBehaviour:
   aimZoom: 1.7
   aimZoomTime: 0.18
   autoAimCone: 5
-  autoAimStrength: 1
+  autoAimStrength: 0.5
   autoAimRange: 1100
   aimAcquireTime: 0.533
   aimReleaseTime: 0.08
   fireCone: 3.2
-  playerBulletSpeedMultiplier: 1.25
-  bulletHiddenAfterMuzzle: 0.02
+  playerBulletSpeedMultiplier: 8
+  bulletRearMargin: 0
   bulletEaseToAim: 1
   bulletEaseTime: 0.03
   arcadeTurnGFraction: 0.85
